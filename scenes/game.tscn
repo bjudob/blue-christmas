@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://dm236etni7dqc"]
 
 [ext_resource type="PackedScene" uid="uid://bolxqdpvfm1n4" path="res://scenes/player.tscn" id="1_80nbo"]
-[ext_resource type="PackedScene" uid="uid://ck28tingaucct" path="res://kay_kit/holiday/basketball.gltf" id="2_yqjtg"]
+[ext_resource type="Script" uid="uid://bug2ky0v1kk0m" path="res://scenes/game.gd" id="1_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://b03oiin8q70jr" path="res://scenes/interactable.tscn" id="3_lnu2h"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mwb40"]
 sky_top_color = Color(1, 1, 1, 1)
@@ -21,9 +22,8 @@ glow_enabled = true
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mwb40"]
 albedo_color = Color(0.54509807, 1, 1, 1)
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_lnu2h"]
-
-[node name="Game" type="Node3D" unique_id=856996944]
+[node name="Game" type="Node3D" unique_id=856996944 groups=["game"]]
+script = ExtResource("1_lbhrr")
 
 [node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=600289666]
 environment = SubResource("Environment_e2o6t")
@@ -41,39 +41,35 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
 use_collision = true
 size = Vector3(200, 1, 200)
 
-[node name="Player" parent="." unique_id=576604213 instance=ExtResource("1_80nbo")]
+[node name="Player" parent="." unique_id=576604213 groups=["player"] instance=ExtResource("1_80nbo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9218194, 54.77648)
 
-[node name="Walls" type="Node3D" parent="." unique_id=229765912]
+[node name="Walls" type="CSGCombiner3D" parent="." unique_id=426959468]
+use_collision = true
 
 [node name="VerticalWall0" type="CSGBox3D" parent="Walls" unique_id=1645694722]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.5, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.5, 2.5, 0)
 size = Vector3(1, 5, 89)
 
 [node name="VerticalWall1" type="CSGBox3D" parent="Walls" unique_id=130533470]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.5, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.5, 2.5, 0)
 size = Vector3(1, 5, 89)
 
 [node name="VerticalWall2" type="CSGBox3D" parent="Walls" unique_id=1887488772]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2.5, 0)
 size = Vector3(1, 5, 89)
 
 [node name="VerticalWall3" type="CSGBox3D" parent="Walls" unique_id=860439212]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2.5, 0)
 size = Vector3(1, 5, 89)
 
 [node name="VerticalWall4" type="CSGBox3D" parent="Walls" unique_id=103200775]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 2.5, 0)
 size = Vector3(1, 5, 89)
 
 [node name="VerticalWall5" type="CSGBox3D" parent="Walls" unique_id=759602959]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.5, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.5, 2.5, 0)
 size = Vector3(1, 5, 89)
 
-[node name="Interactable" type="StaticBody3D" parent="." unique_id=1594128061]
+[node name="Interactable" parent="." unique_id=200899756 instance=ExtResource("3_lnu2h")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4145031, 48.838165)
-
-[node name="Model" parent="Interactable" unique_id=432444485 instance=ExtResource("2_yqjtg")]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactable" unique_id=1340699521]
-shape = SubResource("SphereShape3D_lnu2h")

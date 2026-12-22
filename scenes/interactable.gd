@@ -1,8 +1,8 @@
 class_name Interactable
 extends StaticBody3D
 
-@onready var collision_shape = $CollisionShape3D
-@onready var model = $model
+@onready var collider = $CollisionShape3D
+@onready var model = $Model
 const OUTLINE_MATERIAL = preload("res://materials/outline.tres")
 var mesh
 
@@ -27,9 +27,9 @@ func unfocus():
 
 func enable():
 	visible = true
-	collision_shape.disabled = false
+	collider.disabled = false
 	
 func disable():
 	visible = false
-	collision_shape.disabled = true
+	collider.disabled = true
 	

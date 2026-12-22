@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b03oiin8q70jr"]
+
+[ext_resource type="Script" uid="uid://blf603h3bdpuf" path="res://scenes/interactable.gd" id="1_ij5l6"]
+[ext_resource type="PackedScene" uid="uid://ck28tingaucct" path="res://kay_kit/holiday/basketball.gltf" id="2_8o6w2"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_lnu2h"]
+
+[node name="Interactable" type="StaticBody3D" unique_id=200899756 groups=["interactable"]]
+script = ExtResource("1_ij5l6")
+
+[node name="Model" parent="." unique_id=432444485 instance=ExtResource("2_8o6w2")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=184056383]
+shape = SubResource("SphereShape3D_lnu2h")

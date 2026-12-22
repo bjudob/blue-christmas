@@ -8,7 +8,7 @@ var move_lock = false
 @export var base_speed : float = 7
 @export var sprint_speed : float = 10.0
 
-@onready var collider: CollisionShape3D = $Collider
+@onready var collider: CollisionShape3D = $CollisionShape3D
 @onready var head: Node3D = $Head
 @onready var raycast = $Head/RayCast3D
 
@@ -101,12 +101,12 @@ func rotate_look(rot_input : Vector2):
 	head.rotate_x(look_rotation.x)
 
 func capture_mouse():
-	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 	mouse_captured = true
+	Input.set_mouse_mode(Input.MOUSE_MODE_CAPTURED)
 
 func release_mouse():
-	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 	mouse_captured = false
+	Input.set_mouse_mode(Input.MOUSE_MODE_VISIBLE)
 
 func lock_move():
 	move_lock = true
