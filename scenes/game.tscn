@@ -132,6 +132,166 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 2, 38.5)
 operation = 2
 size = Vector3(1, 3, 1.5)
 
+[node name="VDoor10-11" type="CSGBox3D" parent="Walls" unique_id=1775060764]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.5, 2, 27.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor11-12" type="CSGBox3D" parent="Walls" unique_id=93905255]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2, 27.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor12-13" type="CSGBox3D" parent="Walls" unique_id=2058318446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2, 27.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor13-14" type="CSGBox3D" parent="Walls" unique_id=1409841056]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 2, 27.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor20-21" type="CSGBox3D" parent="Walls" unique_id=1940208390]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.5, 2, 16.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor21-22" type="CSGBox3D" parent="Walls" unique_id=1802168726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2, 16.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor22-23" type="CSGBox3D" parent="Walls" unique_id=96812791]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2, 16.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor23-24" type="CSGBox3D" parent="Walls" unique_id=1355143712]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 2, 16.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor30-31" type="CSGBox3D" parent="Walls" unique_id=668386113]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.5, 2, 5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor31-32" type="CSGBox3D" parent="Walls" unique_id=1428292515]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2, 5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor32-33" type="CSGBox3D" parent="Walls" unique_id=732679664]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2, 5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor33-34" type="CSGBox3D" parent="Walls" unique_id=930817482]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 2, 5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor40-41" type="CSGBox3D" parent="Walls" unique_id=1026781039]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.5, 2, 5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor41-42" type="CSGBox3D" parent="Walls" unique_id=1931180323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2, 5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor42-43" type="CSGBox3D" parent="Walls" unique_id=1797138486]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2, 5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor43-44" type="CSGBox3D" parent="Walls" unique_id=1980694438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 2, 5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor50-51" type="CSGBox3D" parent="Walls" unique_id=1935791513]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.5, 2, -5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor51-52" type="CSGBox3D" parent="Walls" unique_id=578694884]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2, -5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor52-53" type="CSGBox3D" parent="Walls" unique_id=1789341064]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2, -5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor53-54" type="CSGBox3D" parent="Walls" unique_id=329225585]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 2, -5.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor60-61" type="CSGBox3D" parent="Walls" unique_id=346585059]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.5, 2, -16.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor61-62" type="CSGBox3D" parent="Walls" unique_id=96352987]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2, -16.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor62-63" type="CSGBox3D" parent="Walls" unique_id=199262505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2, -16.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor63-64" type="CSGBox3D" parent="Walls" unique_id=32615707]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 2, -16.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor70-71" type="CSGBox3D" parent="Walls" unique_id=1572041233]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.5, 2, -27.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor71-72" type="CSGBox3D" parent="Walls" unique_id=885442637]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2, -27.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor72-73" type="CSGBox3D" parent="Walls" unique_id=1364669219]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2, -27.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor73-74" type="CSGBox3D" parent="Walls" unique_id=560385798]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 2, -27.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor80-81" type="CSGBox3D" parent="Walls" unique_id=1818860113]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.5, 2, -38.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor81-82" type="CSGBox3D" parent="Walls" unique_id=1720707216]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5, 2, -38.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor82-83" type="CSGBox3D" parent="Walls" unique_id=928920799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5, 2, -38.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
+[node name="VDoor83-84" type="CSGBox3D" parent="Walls" unique_id=2108388045]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.5, 2, -38.5)
+operation = 2
+size = Vector3(1, 3, 1.5)
+
 [node name="HDoor00-10" type="CSGBox3D" parent="Walls" unique_id=543996275]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 2, 33)
 operation = 2
@@ -154,6 +314,156 @@ size = Vector3(1.5, 3, 1)
 
 [node name="HDoor04-14" type="CSGBox3D" parent="Walls" unique_id=296317985]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 2, 33)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor10-20" type="CSGBox3D" parent="Walls" unique_id=1286253276]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 2, 22)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor11-21" type="CSGBox3D" parent="Walls" unique_id=819484479]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 2, 22)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor12-22" type="CSGBox3D" parent="Walls" unique_id=1419290937]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 22)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor13-23" type="CSGBox3D" parent="Walls" unique_id=1557707878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 2, 22)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor14-24" type="CSGBox3D" parent="Walls" unique_id=1141545416]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 2, 22)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor20-30" type="CSGBox3D" parent="Walls" unique_id=846869358]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 2, 11)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor21-31" type="CSGBox3D" parent="Walls" unique_id=412913368]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 2, 11)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor22-32" type="CSGBox3D" parent="Walls" unique_id=1989170248]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 11)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor23-33" type="CSGBox3D" parent="Walls" unique_id=614040406]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 2, 11)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor24-34" type="CSGBox3D" parent="Walls" unique_id=1749083419]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 2, 11)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor30-40" type="CSGBox3D" parent="Walls" unique_id=1240516573]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 2, 0)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor31-41" type="CSGBox3D" parent="Walls" unique_id=270858928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 2, 0)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor32-42" type="CSGBox3D" parent="Walls" unique_id=505320762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor33-43" type="CSGBox3D" parent="Walls" unique_id=1896339137]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 2, 0)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor34-44" type="CSGBox3D" parent="Walls" unique_id=1279625602]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 2, 0)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor40-50" type="CSGBox3D" parent="Walls" unique_id=1973720966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 2, -11)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor41-51" type="CSGBox3D" parent="Walls" unique_id=1688565360]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 2, -11)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor42-52" type="CSGBox3D" parent="Walls" unique_id=588003407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -11)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor43-53" type="CSGBox3D" parent="Walls" unique_id=144871690]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 2, -11)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor44-54" type="CSGBox3D" parent="Walls" unique_id=673406398]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 2, -11)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor50-60" type="CSGBox3D" parent="Walls" unique_id=149413472]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 2, -22)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor51-61" type="CSGBox3D" parent="Walls" unique_id=1014638377]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 2, -22)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor52-62" type="CSGBox3D" parent="Walls" unique_id=208054723]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -22)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor53-63" type="CSGBox3D" parent="Walls" unique_id=2060344102]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 2, -22)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor54-64" type="CSGBox3D" parent="Walls" unique_id=1517194909]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 2, -22)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor60-70" type="CSGBox3D" parent="Walls" unique_id=1755203844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -22, 2, -33)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor61-71" type="CSGBox3D" parent="Walls" unique_id=709497722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11, 2, -33)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor62-72" type="CSGBox3D" parent="Walls" unique_id=784883655]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, -33)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor63-73" type="CSGBox3D" parent="Walls" unique_id=661571545]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11, 2, -33)
+operation = 2
+size = Vector3(1.5, 3, 1)
+
+[node name="HDoor64-74" type="CSGBox3D" parent="Walls" unique_id=1581890731]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 2, -33)
 operation = 2
 size = Vector3(1.5, 3, 1)
 
