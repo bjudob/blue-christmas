@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bolxqdpvfm1n4" path="res://scenes/player.tscn" id="1_80nbo"]
 [ext_resource type="Script" uid="uid://bug2ky0v1kk0m" path="res://scenes/game.gd" id="1_lbhrr"]
+[ext_resource type="PackedScene" uid="uid://bfgcxy62c4qun" path="res://scenes/room_start.tscn" id="3_lbhrr"]
 [ext_resource type="PackedScene" uid="uid://b03oiin8q70jr" path="res://scenes/interactable.tscn" id="3_lnu2h"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_mwb40"]
@@ -32,20 +33,23 @@ environment = SubResource("Environment_e2o6t")
 transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 82, 0)
 shadow_enabled = true
 
-[node name="HouseGround" type="CSGBox3D" parent="." unique_id=775725850]
-size = Vector3(56, 1, 89)
-material = SubResource("StandardMaterial3D_mwb40")
+[node name="Ground" type="CSGCombiner3D" parent="." unique_id=182753808]
+use_collision = true
 
-[node name="Ground" type="CSGBox3D" parent="." unique_id=1775338359]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.1, 0)
+[node name="Ground" type="CSGBox3D" parent="Ground" unique_id=1775338359]
 use_collision = true
 size = Vector3(200, 1, 200)
+
+[node name="HouseGround" type="CSGBox3D" parent="Ground" unique_id=775725850]
+operation = 2
+size = Vector3(56, 1, 89)
+material = SubResource("StandardMaterial3D_mwb40")
 
 [node name="Player" parent="." unique_id=576604213 groups=["player"] instance=ExtResource("1_80nbo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.9218194, 54.77648)
 
 [node name="Walls" type="CSGCombiner3D" parent="." unique_id=426959468]
-use_collision = true
+visible = false
 
 [node name="VerticalWall0" type="CSGBox3D" parent="Walls" unique_id=1645694722]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.5, 3.5, 0)
@@ -466,6 +470,11 @@ size = Vector3(1.5, 3, 1)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22, 2, -33)
 operation = 2
 size = Vector3(1.5, 3, 1)
+
+[node name="Rooms" type="Node3D" parent="." unique_id=1680036966]
+
+[node name="RoomStart" parent="Rooms" unique_id=1933931445 instance=ExtResource("3_lbhrr")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 38.35212)
 
 [node name="Interactable" parent="." unique_id=200899756 instance=ExtResource("3_lnu2h")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4145031, 48.838165)

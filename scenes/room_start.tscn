@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://bfgcxy62c4qun"]
+
+[ext_resource type="Script" uid="uid://bjnsxicf4pe4u" path="res://scenes/room.gd" id="1_vkidh"]
+[ext_resource type="PackedScene" uid="uid://cnwth41mykmi3" path="res://scenes/room_template.tscn" id="2_gv2fi"]
+
+[node name="RoomStart" type="Node3D" unique_id=1933931445]
+script = ExtResource("1_vkidh")
+
+[node name="RoomTemplate" parent="." unique_id=712746629 instance=ExtResource("2_gv2fi")]
+is_start_room = true

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bifkyaj152ceo"]
+
+[ext_resource type="PackedScene" uid="uid://cccpv3gf567x5" path="res://kay_kit/holiday/door_gingerbread.gltf" id="1_hpvv5"]
+[ext_resource type="Script" uid="uid://76g18do2nvq0" path="res://scenes/door.gd" id="1_uvdjg"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_uvdjg"]
+size = Vector3(1.8823853, 2.8276367, 0.60375977)
+
+[node name="Door" type="StaticBody3D" unique_id=765090512 groups=["interactable"]]
+script = ExtResource("1_uvdjg")
+
+[node name="Model" parent="." unique_id=1985960847 instance=ExtResource("1_hpvv5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8867525, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1138065316]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.031585693, 1.5148456, -0.016235352)
+shape = SubResource("BoxShape3D_uvdjg")
